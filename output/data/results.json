@@ -1,0 +1,528 @@
+{
+  "parameters": {
+    "g": 9.81,
+    "mass": 1.0,
+    "A": [
+      0,
+      0
+    ],
+    "B": [
+      4,
+      3
+    ],
+    "race_segments": 4096,
+    "reference_segments": 16384,
+    "python": "3.12.3",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "random_seed": null
+  },
+  "race": {
+    "recta": {
+      "time": 1.3034364783429584,
+      "length": 5.0,
+      "final_speed": 7.672027111526653,
+      "energy_residual": 1.0658141036401503e-14,
+      "time_mesh_error": 0.0,
+      "position_mesh_error": 0.0,
+      "speed_mesh_error": 0.0,
+      "timeline_midpoint_error": 1.388888911435515e-07
+    },
+    "parabola": {
+      "time": 1.1713613226355482,
+      "length": 5.198568886114954,
+      "final_speed": 7.672027111526653,
+      "energy_residual": 1.0658141036401503e-14,
+      "time_mesh_error": 2.8303942545271354e-07,
+      "position_mesh_error": 2.1719128869891382e-06,
+      "speed_mesh_error": 2.711331752974777e-06,
+      "timeline_midpoint_error": 5.573365458874268e-07
+    },
+    "descenso": {
+      "time": 1.1616764701351254,
+      "length": 5.719261631937638,
+      "final_speed": 7.672027111526653,
+      "energy_residual": 1.0658141036401503e-14,
+      "time_mesh_error": 3.29004543164757e-07,
+      "position_mesh_error": 2.5241318430958876e-06,
+      "speed_mesh_error": 3.7096014683379863e-06,
+      "timeline_midpoint_error": 8.503022004248449e-07
+    }
+  },
+  "cases": [
+    {
+      "X": 4,
+      "Y": 3,
+      "analytic_time": 1.1358565643860525,
+      "a": 1.5259663295555819,
+      "theta_f": 2.8799537970185387,
+      "analytic_max_depth": 3.0000000000000004,
+      "runs": [
+        {
+          "segments": 12,
+          "seed": "linear",
+          "time": 1.1365805488682936,
+          "iterations": 40,
+          "evaluations": 50,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.3034364783429584,
+          "best_iteration": 40,
+          "max_depth": 3.0,
+          "max_depth_bound": 28,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 12,
+          "seed": "early",
+          "time": 1.1365805488682956,
+          "iterations": 20,
+          "evaluations": 24,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.1419715948904339,
+          "best_iteration": 20,
+          "max_depth": 3.0,
+          "max_depth_bound": 28,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 12,
+          "seed": "dip",
+          "time": 1.1365805488682938,
+          "iterations": 37,
+          "evaluations": 43,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.3484472369149407,
+          "best_iteration": 37,
+          "max_depth": 3.0,
+          "max_depth_bound": 28,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 32,
+          "seed": "linear",
+          "time": 1.1359581863937718,
+          "iterations": 99,
+          "evaluations": 128,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.3034364783429584,
+          "best_iteration": 99,
+          "max_depth": 3.0,
+          "max_depth_bound": 28,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 32,
+          "seed": "early",
+          "time": 1.1359581863936636,
+          "iterations": 63,
+          "evaluations": 67,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.1415498344618111,
+          "best_iteration": 63,
+          "max_depth": 3.0,
+          "max_depth_bound": 28,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 32,
+          "seed": "dip",
+          "time": 1.135958186393662,
+          "iterations": 120,
+          "evaluations": 145,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.3523689116202076,
+          "best_iteration": 120,
+          "max_depth": 3.0,
+          "max_depth_bound": 28,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 80,
+          "seed": "linear",
+          "time": 1.1358728156492206,
+          "iterations": 348,
+          "evaluations": 484,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.3034364783429588,
+          "best_iteration": 348,
+          "max_depth": 3.0,
+          "max_depth_bound": 28,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 80,
+          "seed": "early",
+          "time": 1.1358728156497626,
+          "iterations": 182,
+          "evaluations": 191,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.1414936757848255,
+          "best_iteration": 182,
+          "max_depth": 3.0,
+          "max_depth_bound": 28,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 80,
+          "seed": "dip",
+          "time": 1.1358728156494065,
+          "iterations": 475,
+          "evaluations": 670,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.3529355903111582,
+          "best_iteration": 475,
+          "max_depth": 3.0,
+          "max_depth_bound": 28,
+          "min_interior_depth_bound": 3e-10
+        }
+      ],
+      "refinement": [
+        {
+          "segments": 12,
+          "time": 1.1365805488682936,
+          "relative_error": 0.0006373907630074892,
+          "node_depth_rmse": 0.004694026364669649
+        },
+        {
+          "segments": 32,
+          "time": 1.135958186393662,
+          "relative_error": 8.946728908898436e-05,
+          "node_depth_rmse": 0.0006795531032091334
+        },
+        {
+          "segments": 80,
+          "time": 1.1358728156492206,
+          "relative_error": 1.4307495926520994e-05,
+          "node_depth_rmse": 0.00010982025532242849
+        }
+      ]
+    },
+    {
+      "X": 1.5,
+      "Y": 3,
+      "analytic_time": 0.849921556438719,
+      "a": 3.6084043945886908,
+      "theta_f": 1.401379455902284,
+      "analytic_max_depth": 2.9999999999999996,
+      "runs": [
+        {
+          "segments": 12,
+          "seed": "linear",
+          "time": 0.8500431390409054,
+          "iterations": 34,
+          "evaluations": 43,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 0.8743717709783363,
+          "best_iteration": 34,
+          "max_depth": 3.0,
+          "max_depth_bound": 18.0,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 12,
+          "seed": "early",
+          "time": 0.8500431390409046,
+          "iterations": 18,
+          "evaluations": 23,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 0.8520450911508313,
+          "best_iteration": 18,
+          "max_depth": 3.0,
+          "max_depth_bound": 18.0,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 12,
+          "seed": "dip",
+          "time": 0.8500431390409067,
+          "iterations": 37,
+          "evaluations": 49,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.1956615887134976,
+          "best_iteration": 37,
+          "max_depth": 3.0,
+          "max_depth_bound": 18.0,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 32,
+          "seed": "linear",
+          "time": 0.8499386026269247,
+          "iterations": 97,
+          "evaluations": 119,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 0.8743717709783362,
+          "best_iteration": 97,
+          "max_depth": 3.0,
+          "max_depth_bound": 18.0,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 32,
+          "seed": "early",
+          "time": 0.8499386026269667,
+          "iterations": 50,
+          "evaluations": 58,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 0.852007114844863,
+          "best_iteration": 50,
+          "max_depth": 3.0,
+          "max_depth_bound": 18.0,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 32,
+          "seed": "dip",
+          "time": 0.8499386026269792,
+          "iterations": 135,
+          "evaluations": 177,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.1999259007023548,
+          "best_iteration": 135,
+          "max_depth": 3.0,
+          "max_depth_bound": 18.0,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 80,
+          "seed": "linear",
+          "time": 0.8499242816825224,
+          "iterations": 309,
+          "evaluations": 472,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 0.8743717709783358,
+          "best_iteration": 309,
+          "max_depth": 3.0,
+          "max_depth_bound": 18.0,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 80,
+          "seed": "early",
+          "time": 0.8499242816826937,
+          "iterations": 108,
+          "evaluations": 115,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 0.8520021569618437,
+          "best_iteration": 108,
+          "max_depth": 3.0,
+          "max_depth_bound": 18.0,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 80,
+          "seed": "dip",
+          "time": 0.849924281682412,
+          "iterations": 513,
+          "evaluations": 776,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.2007402162650032,
+          "best_iteration": 513,
+          "max_depth": 3.0,
+          "max_depth_bound": 18.0,
+          "min_interior_depth_bound": 3e-10
+        }
+      ],
+      "refinement": [
+        {
+          "segments": 12,
+          "time": 0.8500431390409046,
+          "relative_error": 0.00014305155724603506,
+          "node_depth_rmse": 0.0027763161364148885
+        },
+        {
+          "segments": 32,
+          "time": 0.8499386026269247,
+          "relative_error": 2.005618998188966e-05,
+          "node_depth_rmse": 0.00040381054076027244
+        },
+        {
+          "segments": 80,
+          "time": 0.849924281682412,
+          "relative_error": 3.2064649640786166e-06,
+          "node_depth_rmse": 6.602700333938188e-05
+        }
+      ]
+    },
+    {
+      "X": 9,
+      "Y": 3,
+      "analytic_time": 1.7637697590914263,
+      "a": 1.8590610796333933,
+      "theta_f": 4.051628024117091,
+      "analytic_max_depth": 3.7181221592667866,
+      "runs": [
+        {
+          "segments": 12,
+          "seed": "linear",
+          "time": 1.7665709060204817,
+          "iterations": 36,
+          "evaluations": 47,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 2.4730968341474897,
+          "best_iteration": 36,
+          "max_depth": 3.704075209180244,
+          "max_depth_bound": 48,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 12,
+          "seed": "early",
+          "time": 1.7665709060204806,
+          "iterations": 22,
+          "evaluations": 26,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.8957408675063494,
+          "best_iteration": 22,
+          "max_depth": 3.7040752463132898,
+          "max_depth_bound": 48,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 12,
+          "seed": "dip",
+          "time": 1.7665709060204802,
+          "iterations": 27,
+          "evaluations": 32,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.8429656032515218,
+          "best_iteration": 27,
+          "max_depth": 3.7040752039110303,
+          "max_depth_bound": 48,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 32,
+          "seed": "linear",
+          "time": 1.764166237003329,
+          "iterations": 114,
+          "evaluations": 147,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 2.4730968341474897,
+          "best_iteration": 114,
+          "max_depth": 3.717325725818436,
+          "max_depth_bound": 48,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 32,
+          "seed": "early",
+          "time": 1.7641662370033824,
+          "iterations": 73,
+          "evaluations": 85,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.8939625099587456,
+          "best_iteration": 73,
+          "max_depth": 3.7173270177366464,
+          "max_depth_bound": 48,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 32,
+          "seed": "dip",
+          "time": 1.7641662370034128,
+          "iterations": 103,
+          "evaluations": 125,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.8426724398265122,
+          "best_iteration": 103,
+          "max_depth": 3.7173246948464174,
+          "max_depth_bound": 48,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 80,
+          "seed": "linear",
+          "time": 1.7638332564416503,
+          "iterations": 394,
+          "evaluations": 543,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 2.4730968341474897,
+          "best_iteration": 394,
+          "max_depth": 3.7180938105052537,
+          "max_depth_bound": 48,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 80,
+          "seed": "early",
+          "time": 1.7638332564412806,
+          "iterations": 255,
+          "evaluations": 299,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.8937266806264228,
+          "best_iteration": 255,
+          "max_depth": 3.718093806859132,
+          "max_depth_bound": 48,
+          "min_interior_depth_bound": 3e-10
+        },
+        {
+          "segments": 80,
+          "seed": "dip",
+          "time": 1.7638332564414376,
+          "iterations": 255,
+          "evaluations": 301,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "initial_time": 1.8426564518103794,
+          "best_iteration": 255,
+          "max_depth": 3.718095941003003,
+          "max_depth_bound": 48,
+          "min_interior_depth_bound": 3e-10
+        }
+      ],
+      "refinement": [
+        {
+          "segments": 12,
+          "time": 1.7665709060204802,
+          "relative_error": 0.0015881590636279111,
+          "node_depth_rmse": 0.011408327591840165
+        },
+        {
+          "segments": 32,
+          "time": 1.764166237003329,
+          "relative_error": 0.00022479006109449344,
+          "node_depth_rmse": 0.0016263036077330633
+        },
+        {
+          "segments": 80,
+          "time": 1.7638332564412806,
+          "relative_error": 3.600092899146039e-05,
+          "node_depth_rmse": 0.00026211377033106273
+        }
+      ]
+    }
+  ],
+  "straight_analytic": 1.3034364783429584,
+  "quintic_ode": {
+    "time": 1.1616760937899135,
+    "error": 3.7634521188323333e-07,
+    "evaluations": 614
+  }
+}
